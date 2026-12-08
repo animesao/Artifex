@@ -78,12 +78,16 @@ jobs:
 
     # Печатает контрольную сумму в том же формате, что и release/<ver>/SHA256SUMS.txt —
     # её можно скопировать в коммит перед тегом, а release job сверит её со своей сборкой.
+    # Дублируется в ::notice-аннотацию: она читается через API даже когда логи
+    # недоступны (annotation попадает в check-run annotations).
     - name: Print JAR checksum (SHA-256)
       run: |
         VERSION="${{ steps.version.outputs.version }}"
         JAR="Artifex-${VERSION}.jar"
         echo "SHA256SUMS:"
         (cd target && sha256sum "$JAR")
+        SUM=$(cd target && sha256sum "$JAR" | awk '{print $1}')
+        echo "::notice title=Artifex JAR SHA-256 (${VERSION})::${SUM}  ${JAR}"
 
     - name: Upload JAR artifact
       uses: actions/upload-artifact@v7
