@@ -31,6 +31,10 @@ Thumbs.db
 # Replit
 .replit
 
+# Python (agent skills scripts)
+__pycache__/
+*.pyc
+
 # Virtual machine crash logs
 hs_err_pid*
 replay_pid*

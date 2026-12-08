@@ -1,11 +1,11 @@
-﻿# Messages and Database — English Guide
+# Messages and Database — English Guide
 
 ## 1. Messages in version 2.5.1
 
 Built-in messages are stored in:
 
 ```text
-src/main/java/me/dcplugin/dcustomitems/api/config/MessagesConfig.java
+src/main/java/me/dcplugin/artifex/api/config/MessagesConfig.java
 ```
 
 On first start, the plugin creates:

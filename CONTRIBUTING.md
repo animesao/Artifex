@@ -59,7 +59,7 @@ Commit types: `feat` (новая фича), `fix` (исправление), `doc
 ## Project Structure
 
 ```
-src/main/java/me/dcplugin/dcustomitems/
+src/main/java/me/dcplugin/artifex/
 ├── Main.java                    # Entry point (delegates to PluginBootstrap)
 ├── bootstrap/
 │   ├── PluginBootstrap.java     # Component initialization
@@ -102,7 +102,9 @@ src/main/java/me/dcplugin/dcustomitems/
 
 ### Modules
 
-- Place new modules in `src/main/resources/items/<module-name>/`
+- Add example modules and items to `samples/` (keep the `EXAMPLE-` prefix — it marks
+  reference material that must not auto-load)
+- A module at runtime is a subfolder of the server's `plugins/Artifex/items/<module-name>/`
 - Include `config.yml` with `enabled: true/false`
 - Include a README.md with usage instructions
 
@@ -126,7 +128,7 @@ mvn clean package
 ## Testing
 
 1. Build the plugin: `mvn package`
-2. Copy `target/DC-CustomItems-*.jar` to your server's `plugins/`
+2. Copy `target/Artifex-*.jar` to your server's `plugins/`
 3. Restart the server
 4. Test with `/ci reload` and `/give`
 
