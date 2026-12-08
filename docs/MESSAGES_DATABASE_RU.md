@@ -1,11 +1,11 @@
-﻿# Сообщения и база данных — русский справочник
+# Сообщения и база данных — русский справочник
 
 ## 1. Сообщения в версии 2.5.1
 
 Встроенные сообщения хранятся в классе:
 
 ```text
-src/main/java/me/dcplugin/dcustomitems/api/config/MessagesConfig.java
+src/main/java/me/dcplugin/artifex/api/config/MessagesConfig.java
 ```
 
 При первом запуске плагин создаёт:

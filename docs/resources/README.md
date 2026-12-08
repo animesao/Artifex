@@ -11,10 +11,10 @@
 
 Комплекс документов архитектуры и каталогов доступен в каталоге `docs/resources/`:
 
-1. [RESOURCE_SYSTEM_AUDIT.md](file:///d:/Artifex/docs/resources/RESOURCE_SYSTEM_AUDIT.md) — Полный технический аудит окружения, разбор логов CustomCraft, диагностика команд перезагрузки и существующих предметов.
-2. [CUSTOM_BLOCKS_ARCHITECTURE.md](file:///d:/Artifex/docs/resources/CUSTOM_BLOCKS_ARCHITECTURE.md) — Архитектура кастомных блоков без модов на чистом Paper 26.3 через матрицу состояний Note Block (800 вариантов, 0 лагов, идеальная коллизия).
-3. [RESOURCE_MASTER_CATALOG.md](file:///d:/Artifex/docs/resources/RESOURCE_MASTER_CATALOG.md) — Мастер-каталог из **150 уникальных материалов** по 9 RPG-ветвям (Огненная, Ледяная, Грозовая, Пустотная, Древняя, Кристаллическая, Природная, Алхимическая, Босс-материалы).
-4. [IRIS_WORLDGEN_INTEGRATION.md](file:///d:/Artifex/docs/resources/IRIS_WORLDGEN_INTEGRATION.md) — Интеграция генерации жил руд в кастомные биомы Iris Dimension Engine v4.3.8.
+1. [RESOURCE_SYSTEM_AUDIT.md](RESOURCE_SYSTEM_AUDIT.md) — Полный технический аудит окружения, разбор логов CustomCraft, диагностика команд перезагрузки и существующих предметов.
+2. [CUSTOM_BLOCKS_ARCHITECTURE.md](CUSTOM_BLOCKS_ARCHITECTURE.md) — Архитектура кастомных блоков без модов на чистом Paper 26.3 через матрицу состояний Note Block (800 вариантов, 0 лагов, идеальная коллизия).
+3. [RESOURCE_MASTER_CATALOG.md](RESOURCE_MASTER_CATALOG.md) — Мастер-каталог из **150 уникальных материалов** по 9 RPG-ветвям (Огненная, Ледяная, Грозовая, Пустотная, Древняя, Кристаллическая, Природная, Алхимическая, Босс-материалы).
+4. [IRIS_WORLDGEN_INTEGRATION.md](IRIS_WORLDGEN_INTEGRATION.md) — Интеграция генерации жил руд в кастомные биомы Iris Dimension Engine v4.3.8.
 
 ---
 
