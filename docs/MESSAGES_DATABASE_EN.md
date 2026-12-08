@@ -1,6 +1,6 @@
 # Messages and Database — English Guide
 
-## 1. Messages in version 2.5.1
+## 1. Messages in version 2.5.2
 
 Built-in messages are stored in:
 

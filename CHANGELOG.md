@@ -7,6 +7,30 @@ extracts the section of the needed version for the GitHub Release notes.
 
 ---
 
+## v2.5.2
+
+**Maintenance patch release.** Documentation and CI hygiene only — no Java code changes, no behavior or API changes.
+
+### Fixed
+- README top navigation: six anchors now correctly target the emoji-prefixed headings (`#что-такое-artifex` → `#-что-такое-artifex` etc.), and «Команды» points at the main commands section instead of an unrelated H3 subsection.
+- README no longer claims `/ci reload` is the only built-in command — the actual core command list (`reload`, `save`, `menu`, `validate`, `debug`, `backup`) is given.
+- `docs/resources/README.md`: four local Windows links (`file:///d:/Artifex/...`) replaced with relative links.
+- `CONTRIBUTING.md`: post-rebrand package path (`me.dcplugin.artifex`), JAR name (`Artifex-*.jar`), and module locations corrected — runtime modules live in the server's `plugins/Artifex/items/`, examples in `samples/` (the previous `src/main/resources/items/` path does not exist).
+- `docs/MESSAGES_DATABASE_RU.md` / `docs/MESSAGES_DATABASE_EN.md`: `MessagesConfig.java` path updated from the legacy `dcustomitems` package to `artifex`.
+- `docs.md`: `trigger-actions:` is documented as removed in 1.328 (it already was, per CHANGELOG and `ItemLoader`).
+
+### Changed
+- GitHub Actions updated to current majors: `checkout@v7`, `setup-java@v6`, `cache@v6`, `upload-artifact@v7`, `download-artifact@v8`, `codeql-action@v4`, `action-gh-release@v3` (Node 24 runtime). CI deprecation warnings eliminated.
+
+### Housekeeping
+- `.gitignore` now ignores `__pycache__/` and `*.pyc`; a stray committed `.pyc` file was untracked.
+- Documentation version references bumped to 2.5.2.
+
+### Compatibility
+- No Java sources, configs, YAML item format, or public API changed.
+
+---
+
 ## v2.5.1
 
 **Stable patch release.** This release completes the Java module shutdown lifecycle without changing the public API or adding any project-specific integration to Artifex Core.
