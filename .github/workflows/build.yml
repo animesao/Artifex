@@ -76,6 +76,15 @@ jobs:
         echo "✅ JAR built: $JAR"
         ls -lh "$JAR"
 
+    # Печатает контрольную сумму в том же формате, что и release/<ver>/SHA256SUMS.txt —
+    # её можно скопировать в коммит перед тегом, а release job сверит её со своей сборкой.
+    - name: Print JAR checksum (SHA-256)
+      run: |
+        VERSION="${{ steps.version.outputs.version }}"
+        JAR="Artifex-${VERSION}.jar"
+        echo "SHA256SUMS:"
+        (cd target && sha256sum "$JAR")
+
     - name: Upload JAR artifact
       uses: actions/upload-artifact@v7
       with:
